@@ -1,0 +1,10 @@
+{
+  "name": "Rider Route Planner",
+  "short_name": "Rider",
+  "description": "The best order for a day of deliveries",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1d2327",
+  "theme_color": "#1d2327",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
