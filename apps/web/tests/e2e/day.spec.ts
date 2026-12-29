@@ -93,6 +93,8 @@ test('a day works without internet, also after the page was closed', async ({ pa
 });
 
 test('a promise changes the order', async ({ page }) => {
+  // In the evening, the other promises of the example would be broken, too.
+  await page.clock.setFixedTime(new Date(2026, 11, 30, 9));
   await page.goto('/');
   await page.getByRole('button', { name: 'Try a made-up day with 18 deliveries' }).click();
   await stops(page, 18);
