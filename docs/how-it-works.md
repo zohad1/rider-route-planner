@@ -64,5 +64,6 @@ A good rider who knows the town does better than "nearest". How much is left to 
 - It does not read house numbers. It leads to the street, not to the door.
 - It does not speak turns. For that, "Go there" opens Google Maps, which needs internet or a map that was loaded there.
 - All deliveries have to be within about 15 kilometres of their middle.
+- A day begins now. If you paste the deliveries on the evening before, a promise for 3 o'clock looks broken until midnight.
 - There is one rider and one day. It does not share parcels between riders.
 - The public map server is run by volunteers and is sometimes busy. The page then says so, and a second try usually helps.
