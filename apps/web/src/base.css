@@ -1,0 +1,171 @@
+@import "@fontsource-variable/overpass";
+
+:root {
+  /* Road signs: asphalt, white paint, the yellow cap of a milestone, and the blue of a direction. */
+  --asphalt: #1d2327;
+  --asphalt-2: #2c3439;
+  --paint: #ffffff;
+  --verge: #eceee8;
+  --rule: #c5cbc4;
+  --ink: #14181a;
+  --ink-soft: #49535a;
+  --cap: #ffc72c;
+  --cap-deep: #f0b400;
+  --sign: #0a4ea3;
+  --sign-deep: #073a7a;
+  --good: #0b6b3a;
+  --good-deep: #07502b;
+  --bad: #b3261e;
+  --bad-pale: #fde8e5;
+  --text: "Overpass Variable", system-ui, sans-serif;
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+  color: var(--ink);
+  background: var(--verge);
+  font: 500 1.0625rem / 1.45 var(--text);
+  -webkit-text-size-adjust: 100%;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+h1 {
+  font: 850 clamp(2.5rem, 9vw, 5rem) / 0.95 var(--text);
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+h2 {
+  font: 800 1.45rem / 1.15 var(--text);
+  letter-spacing: -0.015em;
+}
+h3 {
+  font: 750 1.1rem / 1.25 var(--text);
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+a {
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--sign);
+  outline-offset: 2px;
+}
+/* Thumbs in gloves need large buttons. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.25rem;
+  padding: 0.55rem 1.2rem;
+  border: 0;
+  border-radius: 0.4rem;
+  background: var(--sign);
+  color: #fff;
+  font-weight: 750;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--sign-deep);
+}
+.button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.button.quiet {
+  background: var(--paint);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+.button.quiet:hover {
+  background: #e2e6de;
+}
+.button.good {
+  background: var(--good);
+}
+.button.good:hover {
+  background: var(--good-deep);
+}
+.button.cap {
+  background: var(--cap);
+  color: var(--ink);
+}
+.button.cap:hover {
+  background: var(--cap-deep);
+}
+.link {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+input:not([type="checkbox"], [type="radio"]),
+select,
+textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.55rem 0.75rem;
+  border: 2px solid var(--ink-soft);
+  border-radius: 0.4rem;
+  background: var(--paint);
+}
+input[type="checkbox"] {
+  width: 1.5rem;
+  height: 1.5rem;
+  accent-color: var(--sign);
+}
+.stone {
+  display: inline-grid;
+  place-items: end center;
+  flex: none;
+  width: 2.3rem;
+  height: 2.9rem;
+  padding-bottom: 0.1rem;
+  border: 2px solid var(--ink);
+  border-radius: 1.2rem 1.2rem 0.15rem 0.15rem;
+  background: linear-gradient(var(--cap) 38%, #fff 38%);
+  color: var(--ink);
+  font-weight: 850;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+.warning {
+  padding: 0.7rem 0.9rem;
+  border-left: 5px solid var(--bad);
+  background: var(--bad-pale);
+}
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

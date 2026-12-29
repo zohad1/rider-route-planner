@@ -1,0 +1,64 @@
+.page {
+  display: grid;
+  grid-template-rows: auto minmax(22rem, 1fr);
+  min-height: 100dvh;
+}
+.panel {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 0.75rem;
+  padding: 1.25rem 1rem;
+}
+.panel h1 {
+  font-size: 2rem;
+}
+.hits {
+  width: 100%;
+  max-height: 11rem;
+  overflow-y: auto;
+}
+.hits button {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: 0.5rem 0.25rem;
+  border: 0;
+  border-top: 2px solid var(--rule);
+  background: none;
+  font-weight: 700;
+  text-align: start;
+  cursor: pointer;
+}
+.hits button:hover {
+  background: #fff;
+}
+.map {
+  position: relative;
+  min-height: 22rem;
+}
+.put {
+  position: absolute;
+  left: 50%;
+  bottom: 2rem;
+  transform: translateX(-50%);
+  box-shadow: 0 0 0 2px var(--ink);
+  white-space: nowrap;
+}
+.lost {
+  display: grid;
+  justify-items: start;
+  gap: 1.5rem;
+  padding: 3rem 1.25rem;
+}
+.lost h1 {
+  font-size: 2.2rem;
+}
+@media (min-width: 60rem) {
+  .page {
+    grid-template: 100dvh / 27rem minmax(0, 1fr);
+  }
+  .panel {
+    overflow-y: auto;
+    padding: 2rem;
+  }
+}

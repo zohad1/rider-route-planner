@@ -1,0 +1,64 @@
+.map {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #dfe3dc;
+}
+.map canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+.map canvas:active {
+  cursor: grabbing;
+}
+.map canvas:focus-visible {
+  outline-offset: -4px;
+}
+.buttons {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 1.9rem;
+  display: grid;
+  gap: 1px;
+  background: var(--asphalt);
+  border: 2px solid var(--asphalt);
+  border-radius: 0.3rem;
+}
+.buttons button {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  background: #fff;
+  color: var(--asphalt);
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+}
+.source {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 0.15rem 0.5rem;
+  background: rgb(255 255 255 / 0.88);
+  color: #2f3a36;
+  font-size: 0.75rem;
+  text-decoration: none;
+}
+.pin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 3px solid #fff;
+  border-radius: 50% 50% 50% 0;
+  background: var(--bad);
+  box-shadow: 0 0 0 2px var(--asphalt);
+  transform: translate(-50%, -121%) rotate(-45deg);
+  pointer-events: none;
+}
