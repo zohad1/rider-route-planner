@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/zohad1/rider-route-planner/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zohad1/rider-route-planner/actions/workflows/ci.yml)
 
+**Try it: [rider-route-planner.vercel.app](https://rider-route-planner.vercel.app)**
+
 **All your drops. One good order.** Paste the messages of your customers. You get a short way through all of them, on real roads. Once the map is on your phone, it works without internet.
 
 ![Twelve deliveries in Islamabad and Rawalpindi, in the best order](docs/images/day.webp)
